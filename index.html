@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusTime | College Timetable</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark">CT</span><div><strong>CampusTime</strong><small>STUDENT PORTAL</small></div></div>
+    <nav>
+      <button class="nav-link active" data-view="dashboard"><span>▦</span> Dashboard</button>
+      <button class="nav-link" data-view="timetable"><span>▤</span> My timetable</button>
+      <button class="nav-link" data-view="subjects"><span>▧</span> Subjects</button>
+    </nav>
+    <div class="sidebar-bottom"><div class="profile"><div class="avatar">JG</div><div><strong>Joulie Gupta</strong><small>B.Tech · IT</small></div></div></div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div><p class="eyebrow">MONDAY, 28 DECEMBER 2026</p><h1 id="page-title">Your dashboard</h1></div>
+      <div class="top-actions"><span class="semester-pill">Semester 3</span><button class="icon-btn" title="Notifications">♧</button></div>
+    </header>
+
+    <section id="dashboard-view" class="view">
+      <div class="welcome-card">
+        <div><p class="eyebrow light">YOUR CAMPUS, ORGANIZED</p><h2>Make today count, Joulie. ✨</h2><p>Here’s what your academic day looks like.</p></div>
+        <div class="welcome-icon">📚</div>
+      </div>
+      <div class="stats-grid">
+        <article class="stat-card"><span class="stat-icon lavender">▤</span><div><p>Classes today</p><h3 id="classes-count">4</h3></div></article>
+        <article class="stat-card"><span class="stat-icon mint">◷</span><div><p>Next lecture</p><h3 id="next-class">09:00 AM</h3></div></article>
+        <article class="stat-card"><span class="stat-icon peach">⌂</span><div><p>Classroom</p><h3 id="next-room">B-204</h3></div></article>
+      </div>
+      <div class="section-heading"><div><p class="eyebrow">YOUR SCHEDULE</p><h2>Today’s classes</h2></div><button class="text-btn" data-go="timetable">Full timetable →</button></div>
+      <div id="today-list" class="class-list"></div>
+    </section>
+
+    <section id="timetable-view" class="view hidden">
+      <div class="toolbar"><div><p class="muted">Your weekly class schedule</p></div><select id="day-filter" aria-label="Filter by day"><option value="All">All days</option><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option></select></div>
+      <div class="table-wrap"><table><thead><tr><th>DAY</th><th>TIME</th><th>SUBJECT</th><th>FACULTY</th><th>ROOM</th></tr></thead><tbody id="timetable-body"></tbody></table></div>
+    </section>
+
+    <section id="subjects-view" class="view hidden">
+      <div class="section-heading"><div><p class="eyebrow">SEMESTER 3</p><h2>Your subjects</h2></div></div>
+      <div id="subject-grid" class="subject-grid"></div>
+    </section>
+
+    <footer>CampusTime · A simple timetable manager <span>Made for students</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
